@@ -1,1 +1,5 @@
-Welcome to the SampleGitHubWiki250618 wiki!
+# Wikiのサンプル
+
+サンプルGitHub Wiki へようこそ！
+
+- [サンプルカテゴリページ](category/サンプルカテゴリページ1.md)
